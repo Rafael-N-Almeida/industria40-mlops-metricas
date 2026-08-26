@@ -44,7 +44,7 @@ AUTOR = "Rafael Nunes Almeida"
 DISCIPLINA = "Engenharia de Dados e MLOPs"
 PROFESSOR = "Prof. MSc. Hugo Menezes Barra"
 INSTITUICAO = "UniSENAI"
-LINK_REPOSITORIO = "https://github.com/SEU-USUARIO/SEU-REPOSITORIO"  # <-- ajuste antes de entregar
+LINK_REPOSITORIO = "https://github.com/Rafael-N-Almeida/industria40-mlops-metricas.git"  
 
 PALETA_AZUL = colors.HexColor("#1f4e79")
 PALETA_AZUL_CLARO = colors.HexColor("#dbe9f5")
