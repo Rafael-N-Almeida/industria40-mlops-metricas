@@ -1,0 +1,2 @@
+n_amostras_total,taxa_falha_percentual,n_treino,n_teste,auc_roc,threshold_padrao,custo_threshold_padrao_reais,threshold_otimo,custo_threshold_otimo_reais,economia_reais,economia_percentual
+50000,0.5,35000,15000,0.9849,0.5,772100.0,0.24,584500.0,187600.0,24.3
