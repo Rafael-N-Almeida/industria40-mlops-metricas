@@ -1,0 +1,24 @@
+# Ambiente virtual Python
+venv/
+.venv/
+env/
+
+# Cache e bytecode Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados brutos gerados pelo pipeline (grandes e 100% reprodutíveis via main.py)
+data/*.csv
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+
+# Configurações de IDE
+.vscode/
+.idea/
