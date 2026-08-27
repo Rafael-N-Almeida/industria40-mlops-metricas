@@ -451,11 +451,9 @@ def secao_recomendacoes(styles):
 def secao_entrega(styles):
     elementos = [Paragraph("6. Entrega e Repositório", styles["SecaoTitulo"])]
     texto = (
-        f"O código-fonte modular (.py), o arquivo <b>requirements.txt</b> e o "
-        f"<b>README.md</b> explicativo estão disponíveis no repositório Git: "
-        f"<font color='#1f4e79'>{LINK_REPOSITORIO}</font>. "
-        f"<i>(Substitua este link pelo endereço real do seu repositório antes "
-        f"da entrega no AVA.)</i>"
+    f"O código-fonte modular (.py), o arquivo <b>requirements.txt</b> e o "
+    f"<b>README.md</b> explicativo estão disponíveis no repositório Git: "
+    f"<font color='#1f4e79'>{LINK_REPOSITORIO}</font>."
     )
     elementos.append(Paragraph(texto, styles["CorpoJustificado"]))
     return elementos
